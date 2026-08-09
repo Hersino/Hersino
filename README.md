@@ -1,6 +1,6 @@
 # Hei, jeg er Anwar Hersi 👋
 
-**Nyutdannet IT-utvikler** fra Universitetet i Sørøst-Norge (USN), Campus Bø.  
+
 Jeg brenner for å bygge løsninger som fungerer — fra mobilapper til fullstack-systemer.
 
 ---
