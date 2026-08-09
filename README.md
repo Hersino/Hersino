@@ -37,6 +37,7 @@ Jeg brenner for å bygge løsninger som fungerer — fra mobilapper til fullstac
 
 | Prosjekt | Beskrivelse | Teknologi |
 |----------|-------------|-----------|
+| [StudyWise](https://github.com/26zl/StudyWise) | AI-drevet studieplattform (gruppeprosjekt) — chatbot og fullstack monorepo | Next.js, TypeScript, MongoDB |
 | [mob3000-diskgolf-clean](https://github.com/Hersino/mob3000-diskgolf-clean) | Mobilapp for diskgolf — registrering av runder og baner | Kotlin, Android |
 | [APP2000-G08-25](https://github.com/Hersino/APP2000-G08-25) |  fullstack webapplikasjon | JavaScript |
 | [Sakssystem](https://github.com/Hersino/Sakssystem) | Sakshåndteringssystem med backend-logikk | Java |
